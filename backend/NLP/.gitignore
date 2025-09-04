@@ -1,0 +1,57 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+# --- Ensure backend/NLP and all subfolders are NOT ignored ---
+!backend/NLP/
+!backend/NLP/**
+!src/
+!src/main/
+!src/main/java/
+!src/main/resources/
+
+# Java/Maven
+*.class
+*.jar
+*.war
+*.ear
+
+# Environment/config
+.env
+.env.*
+*.env
+application.properties
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.log
+
+# Eclipse
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
