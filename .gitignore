@@ -1,2 +1,16 @@
-# Ignore all node_modules folders
+﻿# Node
 node_modules/
+
+# Java/Maven
+**/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDE/OS junk
+*.iml
+*.log
+.DS_Store
+.idea/
+.vscode/
