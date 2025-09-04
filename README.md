@@ -106,17 +106,4 @@ Runs at [http://localhost:8080](http://localhost:8080)
 
 ---
 
-## Contributing
-Contributions are welcome! Please open issues or submit pull requests for improvements, bug fixes, or new features.
 
----
-
-## Contact
-For questions, suggestions, or support:
-- Email: [info@guidepro.com](mailto:info@guidepro.com)
-- GitHub: [Your GitHub Profile](https://github.com/)
-
----
-
-## License
-This project is licensed under the MIT License.
